@@ -1,0 +1,11 @@
+state: enabled
+email: matthias.studer@adjda.ch
+fullname: Matthias
+title: Administrator
+access:
+  admin:
+    login: true
+    super: true
+  site:
+    login: true
+hashed_password: $2y$10$/ABKlnKFLRFUpJemwKF08./3PDNEok4xtEbCsb/YXdq42CKSFc942
